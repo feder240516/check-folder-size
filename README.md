@@ -1,6 +1,20 @@
 # check-folder-size
 A little project in python for checking folders and subfolders size. Useful when you are running low on disk space and want to identify heavy folders/files.
 
+![Light theme](docs/screenshot-light.png)
+
+## Features
+ - Clean, modern interface with **light and dark themes** (follows your OS setting on Windows, macOS and GNOME; toggle any time).
+ - Summary of the scanned folder: location, total size and number of folders/files.
+ - Tree view with icons, sizes and a **share-of-parent bar** so heavy items stand out at a glance.
+ - Sort by name or size by clicking the column headers.
+ - Right-click any item to open it, show it in your file manager or copy its path.
+ - Keyboard shortcuts: `Ctrl+O` (`⌘O` on macOS) to choose a folder, `F5` to rescan, `Enter` to open the selected item.
+ - Large folders stay responsive: the scan runs in a separate process and sub-folders are loaded when you expand them.
+ - No dependencies besides Python 3 and Tkinter.
+
+![Dark theme](docs/screenshot-dark.png)
+
 ## Usage
 First, ensure you have python 3 and tkinter installed.
 For Linux users:
